@@ -1,0 +1,121 @@
+/* Estilos complementares ao Tailwind CSS */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.panel {
+  border: 1px solid rgb(51 65 85 / 85%);
+  border-radius: 1rem;
+  background: rgb(15 23 42 / 88%);
+  box-shadow: 0 12px 30px rgb(0 0 0 / 18%);
+}
+
+.section-title {
+  color: #f8fafc;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.nav-link {
+  border: 1px solid rgb(56 189 248 / 35%);
+  border-radius: 9999px;
+  padding: 0.6rem 1.15rem;
+  color: #e2e8f0;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.nav-link:hover,
+.nav-link[aria-current="page"] {
+  border-color: #38bdf8;
+  background: rgb(14 165 233 / 18%);
+  color: #7dd3fc;
+}
+
+.profile-photo {
+  width: min(100%, 260px);
+  height: 360px;
+  border: 3px solid #38bdf8;
+  border-radius: 1rem;
+  object-fit: cover;
+  object-position: center 25%;
+  box-shadow: 0 12px 28px rgb(0 0 0 / 25%);
+}
+
+.github-image {
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  border: 1px solid #334155;
+  border-radius: 0.85rem;
+  object-fit: cover;
+}
+
+.info-card {
+  min-height: 104px;
+  border: 1px solid rgb(56 189 248 / 35%);
+  border-radius: 0.85rem;
+  background: #17243d;
+  padding: 1.2rem;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+.info-label {
+  margin-bottom: 0.35rem;
+  color: #7dd3fc;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.primary-button,
+.secondary-button {
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.65rem;
+  padding: 0.75rem 1.1rem;
+  font-size: 0.95rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 160ms ease, background-color 160ms ease;
+}
+
+.primary-button {
+  background: #0284c7;
+  color: white;
+}
+
+.primary-button:hover {
+  background: #0369a1;
+  transform: translateY(-2px);
+}
+
+.secondary-button {
+  border: 1px solid #0ea5e9;
+  background: #17243d;
+  color: #bae6fd;
+}
+
+.secondary-button:hover {
+  background: #1e3a5f;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .profile-photo {
+    height: 320px;
+  }
+}

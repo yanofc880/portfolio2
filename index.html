@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Yan Cleiton, estudante de Informática.">
+  <title>Yan Cleiton | Portfólio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body class="min-h-screen bg-slate-950 text-slate-100">
+  <header class="border-b border-sky-400/50 bg-slate-900 px-5 py-10 text-center shadow-lg">
+    <p class="mb-2 text-sm font-semibold uppercase tracking-[.25em] text-sky-400">Meu portfólio</p>
+    <h1 class="text-4xl font-bold tracking-tight sm:text-5xl">Yan Cleiton</h1>
+    <p class="mx-auto mt-3 max-w-2xl text-base text-slate-300 sm:text-lg">Apresentação do aluno e da minha jornada na Informática.</p>
+    <nav class="mt-7 flex flex-wrap justify-center gap-3" aria-label="Navegação principal">
+      <a class="nav-link" href="index.html" aria-current="page">Início</a>
+      <a class="nav-link" href="sobre.html">Sobre mim</a>
+      <a class="nav-link" href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main class="mx-auto w-full max-w-6xl space-y-8 px-5 py-10">
+    <section class="panel flex flex-col items-center gap-8 p-6 text-center md:flex-row md:p-10 md:text-left">
+      <img class="profile-photo" src="../img/aluno.webp" alt="Foto de Yan Cleiton">
+      <div class="max-w-2xl">
+        <span class="text-sm font-semibold uppercase tracking-widest text-sky-400">Apresentação</span>
+        <h2 class="mt-2 text-2xl font-bold sm:text-3xl">Yan Cleiton da Silva Rebouças</h2>
+        <p class="mt-4 leading-7 text-slate-300">Aluno do 1º ano do Ensino Médio no curso de Informática.</p>
+        <p class="mt-2 leading-7 text-slate-300">Este portfólio apresenta um pouco sobre minha vida escolar, meus estudos, minhas tecnologias e formas de contato.</p>
+        <a class="primary-button mt-6 inline-flex" href="sobre.html">Conheça minha história</a>
+      </div>
+    </section>
+
+    <section class="panel p-6 sm:p-8">
+      <h2 class="section-title">Informações do aluno</h2>
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <article class="info-card"><p class="info-label">Nome</p><p>Yan Cleiton da Silva Rebouças</p></article>
+        <article class="info-card"><p class="info-label">Escola</p><p>EEEP Jeová Costa Lima</p></article>
+        <article class="info-card"><p class="info-label">Escolaridade</p><p>1º ano do Ensino Médio</p></article>
+        <article class="info-card"><p class="info-label">Curso</p><p>Informática</p></article>
+      </div>
+    </section>
+
+    <section class="panel p-6 sm:p-8">
+      <h2 class="section-title">Meu GitHub</h2>
+      <div class="mt-6 flex flex-col items-center gap-6 lg:flex-row">
+        <img class="github-image" src="../img/github.webp" alt="Imagem do perfil do GitHub de Yan Cleiton">
+        <div class="text-center lg:text-left">
+          <p class="text-lg text-slate-300">Perfil: <strong class="text-white">yanofc880</strong></p>
+          <div class="mt-5 flex flex-wrap justify-center gap-3 lg:justify-start">
+            <a class="primary-button" href="https://github.com/yanofc880" target="_blank" rel="noopener noreferrer">Acessar GitHub</a>
+            <a class="secondary-button" href="https://github.com/yanofc880/projeto-php" target="_blank" rel="noopener noreferrer">Projeto PHP</a>
+            <a class="secondary-button" href="https://github.com/yanofc880/projeto-portifolio" target="_blank" rel="noopener noreferrer">Projeto do site</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-slate-800 bg-slate-950 px-5 py-6 text-center text-sm text-slate-400">
+    © 2026 Yan Cleiton da Silva Rebouças — Portfólio desenvolvido na disciplina de HTML/CSS.
+  </footer>
+</body>
+</html>
